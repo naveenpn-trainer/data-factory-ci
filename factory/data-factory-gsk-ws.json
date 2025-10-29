@@ -1,0 +1,9 @@
+{
+	"name": "data-factory-gsk-ws",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6825a5aa-aad2-4151-b038-d458024ba29c",
+		"tenantId": "8fc31479-3dc4-46a4-9b03-b092690e4885"
+	}
+}
